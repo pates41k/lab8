@@ -1,0 +1,14 @@
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\obj\Debug\lab8zhiv.csproj.AssemblyReference.cache
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\obj\Debug\MainWindow.baml
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\obj\Debug\MainWindow.g.cs
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\obj\Debug\App.g.cs
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\obj\Debug\lab8zhiv_MarkupCompile.cache
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\obj\Debug\lab8zhiv.g.resources
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\obj\Debug\lab8zhiv.Properties.Resources.resources
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\obj\Debug\lab8zhiv.csproj.GenerateResource.cache
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\obj\Debug\lab8zhiv.csproj.CoreCompileInputs.cache
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\bin\Debug\lab8zhiv.exe.config
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\bin\Debug\lab8zhiv.exe
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\bin\Debug\lab8zhiv.pdb
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\obj\Debug\lab8zhiv.exe
+C:\Users\Антон\source\repos\lab8zhiv\lab8zhiv\obj\Debug\lab8zhiv.pdb
